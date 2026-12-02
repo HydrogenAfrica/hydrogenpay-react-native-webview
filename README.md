@@ -63,7 +63,7 @@ export default function App() {
         email="test@mail.com" // REQUIRED
         customerName="John Doe" // REQUIRED
         meta="ewr34we4w" // OPTIONAL
-        apiKey="PK_TEST_XXXXXXXXXXXXXXX" // REQUIRED
+        apiKey="PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" // REQUIRED
         description="Test description" // OPTIONAL
         currency="NGN" // REQUIRED
         onClose={(e) => onClose(e)} // OPTIONAL
@@ -116,7 +116,7 @@ export default function App() {
         email="test@mail.com" // REQUIRED
         customerName="John Doe" // REQUIRED
         meta="ewr34we4w" // OPTIONAL
-        apiKey="PK_TEST_XXXXXXXXXXXXXXX" // REQUIRED
+        apiKey="PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" // REQUIRED
         description="Test description" // OPTIONAL
         currency="NGN" // REQUIRED
         onClose={(e) => onClose(e)} // OPTIONAL
@@ -179,7 +179,7 @@ export default function App() {
         email="test@mail.com" // REQUIRED
         customerName="John Doe" // REQUIRED
         meta="ewr34we4w" // OPTIONAL
-        apiKey="PK_TEST_XXXXXXXXXXXXXXX" // REQUIRED
+        apiKey="PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" // REQUIRED
         description="Test description" // OPTIONAL
         currency="NGN" // REQUIRED
         onClose={(e) => onClose(e)} // OPTIONAL
